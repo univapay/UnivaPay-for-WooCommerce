@@ -10,19 +10,21 @@ on:
 jobs:
   test:
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         include:
-          - php-version: '7.4'
-            wordpress-version: 'latest'
-            woocommerce-version: '9.9.5'
           - php-version: '8.2'
-            wordpress-version: 'latest'
+            wordpress-version: '6.7'
             woocommerce-version: '9.9.5'
+          - php-version: '8.4'
+            wordpress-version: '7.0'
+            woocommerce-version: '10.9.3'
           - php-version: '8.3'
             wordpress-version: 'latest'
-            woocommerce-version: '10.9.3'
-      max-parallel: 2
+            woocommerce-version: '11.4.1'
+          - php-version: '8.6'
+            wordpress-version: 'latest'
+            woocommerce-version: '11.4.1'
     name: Run Tests
     runs-on: ubuntu-latest
     defaults:
