@@ -14,7 +14,7 @@ class WCOrderCompletePage {
 		.find( 'span.wc-block-order-confirmation-summary-list-item__value' );
 	orderEmail = this.summaryList
 		.nth( 3 )
-		.find( 'span.wc-block-order-confirmation-summary-list-item__value' );
+		.find( '.wc-block-order-confirmation-summary-list-item__value' );
 	orderPaymentMethod = this.summaryList
 		.nth( 4 )
 		.find( 'span.wc-block-order-confirmation-summary-list-item__value' );
