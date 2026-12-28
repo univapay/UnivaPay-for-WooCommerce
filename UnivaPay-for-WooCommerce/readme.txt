@@ -2,9 +2,9 @@
 Contributors: yui5m
 Tags: credit card, payment request, woocommerce
 Requires at least: 6.2.2
-Tested up to: 7.0
-Requires PHP: 7.4
-Stable tag: 0.4.8
+Tested up to: 7.2
+Requires PHP: 8.2
+Stable tag: 0.4.9
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -18,7 +18,7 @@ https://www.univapay.com/contactus/form/
 
 == Compatibility ==
 
-このプラグインは WooCommerce 10.9.3 まで対応しています。
+このプラグインは WooCommerce 11.4.1 まで対応しています。
 
 = Privacy Policy =
 
@@ -39,6 +39,10 @@ https://www.univapay.com/yakkan/
 3. リンクフォーム「支払画面」
 
 == Changelog ==
+
+= 0.4.9 =
+* PHPの最低要件を8.2に変更しました（PHP 8.1以下はサポート対象外）
+* WooCommerce 11.4.1、WordPress 7.2対応
 
 = 0.4.8 =
 * クラシックチェックアウトのフローを標準の動作に合わせて修正しました

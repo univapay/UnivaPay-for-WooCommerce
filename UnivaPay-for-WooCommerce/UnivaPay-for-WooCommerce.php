@@ -5,7 +5,9 @@
  * Description: UnivaPayを使用して店舗でクレジットカード決済が可能です。
  * Author: UnivaPay
  * Author URI: https://univapay.com/service/
- * Version: 0.4.8
+ * Version: 0.4.9
+ * Requires PHP: 8.2
+ * WC tested up to: 11.4
  *
  * @package UnivaPay-for-WooCommerce
  */
